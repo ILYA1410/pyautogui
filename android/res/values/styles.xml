@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PyAutoGUI Clicker</string>
+    <string name="service_name">PyAutoGUI Clicker controls</string>
+    <string name="service_description">Tap the position you choose and control runs from a floating panel or a hardware keyboard. The service does not read screen contents or record typing.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#79E2CA</item>
+        <item name="android:windowBackground">#0F1621</item>
+        <item name="android:statusBarColor">#0F1621</item>
+        <item name="android:navigationBarColor">#0F1621</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

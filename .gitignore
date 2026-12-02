@@ -1,0 +1,7 @@
+/.tools/
+/out/
+/.vs/
+/keystores/
+*.p12
+*.jks
+*.keystore
